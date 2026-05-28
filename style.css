@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* MAP MUST HAVE HEIGHT OR IT WILL BE BLANK */
+#map {
+    height: 100vh;
+    width: 100%;
+}
+
+/* USER MANUAL BUTTON */
+#manualBtn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 9999;
+    padding: 10px 15px;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* USER MANUAL PANEL */
+#manualPanel {
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    width: 260px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    z-index: 9999;
+    display: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}

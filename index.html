@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mine Hazard GIS System</title>
+
+    <!-- Leaflet CSS (MUST BE FIRST) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- USER MANUAL BUTTON -->
+    <button id="manualBtn">User Manual</button>
+
+    <!-- USER MANUAL PANEL -->
+    <div id="manualPanel">
+        <h2>User Manual</h2>
+
+        <p>1. Open the GIS dashboard.</p>
+        <p>2. Click anywhere on the map.</p>
+        <p>3. A marker will appear at the selected location.</p>
+        <p>4. Coordinates will be displayed.</p>
+        <p>5. Hazard level will be calculated automatically.</p>
+        <p>6. Risk levels: LOW, MEDIUM, HIGH.</p>
+
+        <button onclick="closeManual()">Close</button>
+    </div>
+
+    <!-- MAP CONTAINER -->
+    <div id="map"></div>
+
+    <!-- Leaflet JS (MUST LOAD BEFORE YOUR SCRIPT) -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- YOUR SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
